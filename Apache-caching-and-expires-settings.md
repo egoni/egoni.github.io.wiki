@@ -1,4 +1,4 @@
-Notes for caching status code in client browser:
+Notes for client browser caching status codes:
 
 Return Code | Description
 ------------ | -------------
