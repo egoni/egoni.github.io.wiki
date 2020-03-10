@@ -1,4 +1,3 @@
-Example
 ```Apache
 <IfModule mod_headers.c>
 	Header always append X-Frame-Options SAMEORIGIN
