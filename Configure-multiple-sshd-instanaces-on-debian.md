@@ -1,4 +1,3 @@
-# Configure multiple sshd instanaces on debian
 Copy default sshd configuration and systemd file:
 ```
 cp /etc/ssh/sshd_config /etc/ssh/sshd-foo_config
