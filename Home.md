@@ -1,6 +1,6 @@
 Welcome to the Documentation wiki!
 # SSH
-* [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/Configure-multiple-sshd-instanaces)
+* [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
 
 # Apache
 * [Caching and expires settings](https://github.com/egoni/Documentation/wiki/Apache-caching-and-expires-settings)
