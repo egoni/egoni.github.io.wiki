@@ -1,4 +1,4 @@
-Remote computer from domain
+Remove computer from domain
 ```PowerShell
 Remove-Computer -UnjoinDomaincredential DOMAIN\Administrator -PassThru -Verbose -Restart
 ```
