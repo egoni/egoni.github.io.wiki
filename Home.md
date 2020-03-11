@@ -10,6 +10,9 @@
 # APT
 * [Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
 
+# Azure
+* [PowerShell login](https://github.com/egoni/Documentation/wiki/Azure-powershell-login)
+
 # PHP
 * [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
 
