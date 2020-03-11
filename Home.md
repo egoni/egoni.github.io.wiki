@@ -11,3 +11,6 @@ Welcome to the Documentation wiki!
 * [Example rewrite rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
 * [LDAP authentication](https://github.com/egoni/Documentation/wiki/Apache-ldap-authentication)
 
+# APT
+* [Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
+
