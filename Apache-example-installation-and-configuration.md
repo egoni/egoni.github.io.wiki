@@ -212,4 +212,27 @@ Enable new default sites:
 ```
 a2ensite 000-mydefault 000-mydefault-ssl
 ```
+Restart apache daemon
+```
+systemctl restart apache2
+```
+
+***
+
+For PHP installation:
+```
+apt-get install libapache2-mod-php
+```
+Create custom configuration:
+```
+vi /etc/php/7.0/apache2/conf.d/99-myconfig.ini
+```
+```INI
+session.cookie_httponly = 1
+session.cookie_secure = 1
+```
+Restart apache daemon
+```
+systemctl restart apache2
+```
 
