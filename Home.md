@@ -19,5 +19,7 @@
 # SSH
 * [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
 
+# Windows
+* [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
 
 
