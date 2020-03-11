@@ -14,6 +14,9 @@ Overview of various ICT documentations
 # PHP
 * [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
 
+# Storage
+* [AutoFS configuration](https://github.com/egoni/Documentation/wiki/Storage-AutoFS-configuration)
+
 # SSH
 * [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
 
