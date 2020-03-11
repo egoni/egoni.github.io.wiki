@@ -1,4 +1,4 @@
-Install Apache
+Install apache daemon
 ```
 apt-get install apache2 libapache2-mod-php
 ```
@@ -117,7 +117,7 @@ Activate configuration
 ```
 a2enconf myconfig
 ```
-Install mod-security2
+Install apache security2 module
 ```
 apt-get install libapache2-mod-security2 modsecurity-crs
 ```
