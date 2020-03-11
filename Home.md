@@ -1,7 +1,3 @@
-Welcome to the Documentation wiki!
-# SSH
-* [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
-
 # Apache
 * [Caching and expires settings](https://github.com/egoni/Documentation/wiki/Apache-caching-and-expires-settings)
 * [Content security configuration](https://github.com/egoni/Documentation/wiki/Apache-content-security-configuration)
@@ -13,4 +9,12 @@ Welcome to the Documentation wiki!
 
 # APT
 * [Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
+
+# PHP
+* [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
+
+# SSH
+* [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
+
+
 
