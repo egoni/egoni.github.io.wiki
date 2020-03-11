@@ -9,4 +9,5 @@ Welcome to the Documentation wiki!
 * [Monitoring memory usage](https://github.com/egoni/Documentation/wiki/Apache-monitoring-memory-usage)
 * [Example installation and configuration](https://github.com/egoni/Documentation/wiki/Apache-example-installation-and-configuration)
 * [Example rewrite rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
+* [LDAP authentication](https://github.com/egoni/Documentation/wiki/Apache-ldap-authentication)
 
