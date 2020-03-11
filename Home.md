@@ -7,5 +7,5 @@ Welcome to the Documentation wiki!
 * [Content security configuration](https://github.com/egoni/Documentation/wiki/Apache-content-security-configuration)
 * [Error pages XSS security fix](https://github.com/egoni/Documentation/wiki/Apache-error-pages-XSS-security-fix)
 * [Monitoring memory usage](https://github.com/egoni/Documentation/wiki/Apache-monitoring-memory-usage)
-
+* [Apache example installation and configuration](https://github.com/egoni/Documentation/wiki/Apache-example-installation-and-configuration)
 
