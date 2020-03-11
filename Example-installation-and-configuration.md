@@ -1,6 +1,6 @@
 Install apache daemon
 ```
-apt-get install apache2 libapache2-mod-php
+apt-get install apache2
 ```
 Deactivate modules that are not required
 ```
@@ -115,7 +115,7 @@ CustomLog "|/usr/bin/logger -t httpd -p local0.info" combined
 ```
 Activate configuration
 ```
-a2enconf myconfig
+a2enconf 99-myconfig
 ```
 Install apache security2 module
 ```
@@ -137,6 +137,7 @@ Copy error pages
 cp -r /usr/share/apache2/error /var/www/
 ```
 Check if error pages are still vulnerable: [Apache error pages XSS security fix](https://github.com/egoni/Documentation/wiki/Apache-error-pages-XSS-security-fix)
+
 Create directory for server certificates
 ```
 mkdir /etc/apache2/ssl
@@ -163,6 +164,7 @@ SSLCertificateKeyFile /etc/apache2/ssl/key.pem
 #SSLUseStapling on
 ```
 If one of the virtual hosts needs tls just include the tls configuration like this in `<VirtualHost>` section: `Include ssl/ssl.conf`
+
 Disable default sites:
 ```
 a2dissite 000-default default-ssl
