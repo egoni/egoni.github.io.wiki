@@ -8,4 +8,5 @@ Welcome to the Documentation wiki!
 * [Error pages XSS security fix](https://github.com/egoni/Documentation/wiki/Apache-error-pages-XSS-security-fix)
 * [Monitoring memory usage](https://github.com/egoni/Documentation/wiki/Apache-monitoring-memory-usage)
 * [Example installation and configuration](https://github.com/egoni/Documentation/wiki/Apache-example-installation-and-configuration)
+* [Example Rewrite Rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
 
