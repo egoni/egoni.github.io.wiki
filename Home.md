@@ -6,5 +6,6 @@ Welcome to the Documentation wiki!
 * [Caching and expires settings](https://github.com/egoni/Documentation/wiki/Apache-caching-and-expires-settings)
 * [Content security configuration](https://github.com/egoni/Documentation/wiki/Apache-content-security-configuration)
 * [Error pages XSS security fix](https://github.com/egoni/Documentation/wiki/Apache-error-pages-XSS-security-fix)
+* [Monitoring memory usage](https://github.com/egoni/Documentation/wiki/Apache-monitoring-memory-usage)
 
 
