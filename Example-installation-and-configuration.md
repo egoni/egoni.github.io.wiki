@@ -132,3 +132,82 @@ Disable configurations that are not required
 ```
 a2disconf other-vhosts-access-log security charset localized-error-pages serve-cgi-bin
 ```
+Copy error pages
+```
+cp -r /usr/share/apache2/error /var/www/
+```
+Check if error pages are still vulnerable: [Apache error pages XSS security fix](https://github.com/egoni/Documentation/wiki/Apache-error-pages-XSS-security-fix)
+Create directory for server certificates
+```
+mkdir /etc/apache2/ssl
+```
+Create tls configuration:
+```
+vi /etc/apache2/ssl/ssl.conf
+```
+```Apache
+SSLEngine on
+SSLProtocol All -SSLv2 -SSLv3
+SSLHonorCipherOrder On
+SSLCompression Off
+SSLCipherSuite 'EDH+CAMELLIA:EDH+aRSA:EECDH+aRSA+AESGCM:EECDH+aRSA+SHA384:EECDH+aRSA+SHA256:EECDH:+CAMELLIA256:+AES256:+CAMELLIA128:+AES128:+SSLv3:!aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!DSS:!RC4:!SEED:!ECDSA:CAMELLIA256-SHA:AES256-SHA:CAMELLIA128-SHA:AES128-SHA'
+ 
+<IfModule mod_headers.c>
+        Header always set Strict-Transport-Security "max-age=63072000; includeSubdomains; preload"
+</IfModule>
+ 
+SSLCertificateFile /etc/apache2/ssl/cert.pem
+SSLCertificateKeyFile /etc/apache2/ssl/key.pem
+#SSLCertificateChainFile /etc/apache2/ssl/SSL_CA_Bundle.pem
+ 
+#SSLUseStapling on
+```
+If one of the virtual hosts needs tls just include the tls configuration like this in `<VirtualHost>` section: `Include ssl/ssl.conf`
+Disable default sites:
+```
+a2dissite 000-default default-ssl
+```
+Create new default site:
+```
+vi /etc/apache2/sites-available/000-mydefault.conf
+```
+```Apache
+<VirtualHost *:80>
+ 
+        ServerAdmin webmaster@localhost
+ 
+        DocumentRoot /var/www/html
+ 
+        <Directory /var/www/html>
+                Options None
+                AllowOverride None
+                Require all denied
+        </Directory>
+ 
+</VirtualHost>
+```
+```
+vi /etc/apache2/sites-available/000-mydefault-ssl.conf
+```
+```Apache
+<VirtualHost *:443>
+ 
+        ServerAdmin webmaster@localhost
+ 
+        DocumentRoot /var/www/html
+ 
+        <Directory /var/www/html>
+                Options None
+                AllowOverride None
+                Require all denied
+        </Directory>
+ 
+        Include ssl/ssl.conf
+ 
+</VirtualHost>
+```
+Enable new default sites:
+```
+a2ensite 000-mydefault 000-mydefault-ssl
+```
+
