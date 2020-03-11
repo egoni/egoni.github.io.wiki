@@ -10,16 +10,17 @@
 # APT
 * [Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
 
-# Azure
-* [PowerShell login](https://github.com/egoni/Documentation/wiki/Azure-powershell-login)
-
 # PHP
 * [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
 
 # SSH
 * [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
 
-# Windows
+# Microsoft
+## Cloud
+* [Azure PowerShell login](https://github.com/egoni/Documentation/wiki/Azure-powershell-login)
+* [connect Office 365 with PowerShell](https://github.com/egoni/Documentation/wiki/Cloud-connect-Office-365-with-PowerShell)
+## Windows
 * [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
 
 
