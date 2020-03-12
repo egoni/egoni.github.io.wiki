@@ -22,6 +22,8 @@ Overview of various ICT documentations
 ## SSH
 * [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
 
+## System
+* [Disable CTRL+ALT+DEL reboot](https://github.com/egoni/Documentation/wiki/Disable-CTRL-ALT-DEL-reboot)
 # Microsoft
 ## Cloud
 * [Azure PowerShell login](https://github.com/egoni/Documentation/wiki/Azure-powershell-login)
