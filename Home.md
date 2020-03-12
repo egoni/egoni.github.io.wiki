@@ -1,5 +1,10 @@
 Overview of various ICT documentations
-# Apache
+# Development
+## PHP
+* [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
+
+# Linux
+## Apache
 * [Caching and expires settings](https://github.com/egoni/Documentation/wiki/Apache-caching-and-expires-settings)
 * [Content security configuration](https://github.com/egoni/Documentation/wiki/Apache-content-security-configuration)
 * [Error pages XSS security fix](https://github.com/egoni/Documentation/wiki/Apache-error-pages-XSS-security-fix)
@@ -8,16 +13,13 @@ Overview of various ICT documentations
 * [Example rewrite rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
 * [LDAP authentication](https://github.com/egoni/Documentation/wiki/Apache-ldap-authentication)
 
-# APT
+## APT
 * [Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
 
-# PHP
-* [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
-
-# Storage
+## Storage
 * [AutoFS configuration](https://github.com/egoni/Documentation/wiki/Storage-AutoFS-configuration)
 
-# SSH
+## SSH
 * [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
 
 # Microsoft
@@ -26,5 +28,3 @@ Overview of various ICT documentations
 * [Office 365 connect with PowerShell](https://github.com/egoni/Documentation/wiki/Office-365-connect-with-PowerShell)
 ## Windows
 * [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
-
-
