@@ -16,6 +16,7 @@ Overview of various ICT documentations
 ## Package management
 * [APT Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
 * [Compiling debian package](https://github.com/egoni/Documentation/wiki/Compiling-debian-package)
+* [Compiling redhat package](https://github.com/egoni/Documentation/wiki/Compiling-rpm-package)
 
 ## Storage
 * [AutoFS configuration](https://github.com/egoni/Documentation/wiki/Storage-AutoFS-configuration)
