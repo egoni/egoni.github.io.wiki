@@ -13,8 +13,9 @@ Overview of various ICT documentations
 * [Example rewrite rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
 * [LDAP authentication](https://github.com/egoni/Documentation/wiki/Apache-ldap-authentication)
 
-## APT
-* [Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
+## Package management
+* [APT Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
+* [Compiling debian package](https://github.com/egoni/Documentation/wiki/Compiling-debian-package)
 
 ## Storage
 * [AutoFS configuration](https://github.com/egoni/Documentation/wiki/Storage-AutoFS-configuration)
