@@ -1,5 +1,5 @@
 Overview of various ICT documentations
-# Development
+# Code Snippets
 ## PHP
 * [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
 
