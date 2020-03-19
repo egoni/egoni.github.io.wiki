@@ -13,6 +13,9 @@ Overview of various ICT documentations
 * [Example rewrite rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
 * [LDAP authentication](https://github.com/egoni/Documentation/wiki/Apache-ldap-authentication)
 
+## Debian
+* [Configure timezone](https://github.com/egoni/Documentation/wiki/Debian-configure-timezone)
+
 ## Package management
 * [APT Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
 * [Compiling debian package](https://github.com/egoni/Documentation/wiki/Compiling-debian-package)
@@ -32,3 +35,5 @@ Overview of various ICT documentations
 * [Office 365 connect with PowerShell](https://github.com/egoni/Documentation/wiki/Office-365-connect-with-PowerShell)
 ## Windows
 * [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
+## Hyper-V
+* [Linux EFI boot loader fix](https://github.com/egoni/Documentation/wiki/Hyper-V-linux-EFI-boot-loader-fix)
