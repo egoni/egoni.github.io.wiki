@@ -32,6 +32,7 @@ Overview of various ICT documentations
 
 ## System
 * [Disable CTRL+ALT+DEL reboot](https://github.com/egoni/Documentation/wiki/Disable-CTRL-ALT-DEL-reboot)
+* [Find commands](https://github.com/egoni/Documentation/wiki/Linux-find-commands)
 # Microsoft
 ## Cloud
 * [Azure PowerShell login](https://github.com/egoni/Documentation/wiki/Azure-powershell-login)
