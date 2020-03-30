@@ -41,3 +41,6 @@ Overview of various ICT documentations
 * [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
 ## Hyper-V
 * [Linux EFI boot loader fix](https://github.com/egoni/Documentation/wiki/Hyper-V-linux-EFI-boot-loader-fix)
+
+# TLS
+* [Create CA and server certificates](https://github.com/egoni/Documentation/wiki/TLS-create-CA-and-server-certificates)
