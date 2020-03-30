@@ -16,6 +16,9 @@ Overview of various ICT documentations
 ## Debian
 * [Configure timezone](https://github.com/egoni/Documentation/wiki/Debian-configure-timezone)
 
+## Mail
+* [Dovecot sieve rules](https://github.com/egoni/Documentation/wiki/Mail-dovecot-sieve-rules)
+
 ## Package management
 * [APT Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
 * [Compiling debian package](https://github.com/egoni/Documentation/wiki/Compiling-debian-package)
