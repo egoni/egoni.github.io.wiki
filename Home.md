@@ -38,6 +38,7 @@ Overview of various ICT documentations
 * [Azure PowerShell login](https://github.com/egoni/Documentation/wiki/Azure-powershell-login)
 * [Office 365 connect with PowerShell](https://github.com/egoni/Documentation/wiki/Office-365-connect-with-PowerShell)
 * [Exchange search and delete mailbox items](https://github.com/egoni/Documentation/wiki/Exchange-search-and-delete-mailbox-items)
+* [Exchange Calendar Settings](https://github.com/egoni/Documentation/wiki/Exchange-calendar-settings)
 ## Windows
 * [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
 ## Hyper-V
