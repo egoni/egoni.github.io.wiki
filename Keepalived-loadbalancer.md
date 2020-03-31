@@ -28,7 +28,7 @@ Example configuration
 ```bash
 vi /etc/keepalived/keepalived.conf
 ```
-```yaml
+```ini
 ! Configuration File for keepalived
 ! keepalived-1.lenux.org
  
