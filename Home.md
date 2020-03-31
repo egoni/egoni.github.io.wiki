@@ -12,6 +12,7 @@ Overview of various ICT documentations
 * [Example installation and configuration](https://github.com/egoni/Documentation/wiki/Apache-example-installation-and-configuration)
 * [Example rewrite rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
 * [LDAP authentication](https://github.com/egoni/Documentation/wiki/Apache-ldap-authentication)
+* [HTTPS redirect](https://github.com/egoni/Documentation/wiki/Apache-HTTPS-redirect)
 
 ## Debian
 * [Configure timezone](https://github.com/egoni/Documentation/wiki/Debian-configure-timezone)
