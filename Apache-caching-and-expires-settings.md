@@ -3,7 +3,7 @@ Notes for client browser caching status codes:
 Return Code | Description
 ------------ | -------------
 200 OK | no caching client browser gets file from remote server
-304 OK | client browser checks if file on remote server changed (with ETag method), if not client browser gets file from local cache, if not client browser gets file from remote server
+304 OK | client browser checks if file on remote server has changed (with ETag methode), if not client browser gets file from the browsers local cache, if not client browser gets file from remote server
 200 Cache | client browser gets file from cache
 
 Some example settings:
