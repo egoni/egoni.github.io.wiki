@@ -110,5 +110,4 @@ route-nopull
 -----END PRIVATE KEY-----
 </key>
 ```
-Force provisioning on the controller for the USG.
-```
+Force provisioning on the controller for the USG. All devices on the VLAN 50 will routet trought the VPN connection.
