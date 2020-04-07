@@ -110,7 +110,7 @@ vi /etc/ufw/before.rules
 COMMIT
 # END OpenVPN
 ```
-Reload ufw rules
+Reload ufw rules:
 ```
 ufw disable
 ufw enable
