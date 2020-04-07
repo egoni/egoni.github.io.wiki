@@ -1,6 +1,7 @@
 # Code Snippets
 ## PHP
 * [JSON output](https://github.com/egoni/Documentation/wiki/PHP-json-output)
+* [Caching DoS protection](https://github.com/egoni/documentation/wiki/PHP-caching-DoS-protection)
 
 # Linux
 ## Apache
