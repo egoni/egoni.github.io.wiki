@@ -48,6 +48,8 @@ Overview of various ICT documentations
 ## Hyper-V
 * [Linux EFI boot loader fix](https://github.com/egoni/Documentation/wiki/Hyper-V-linux-EFI-boot-loader-fix)
 
+# Networking
+* [Unifi USG OpenVPN client connection with VLAN](https://github.com/egoni/Documentation/wiki/Unifi-USG-OpenVPN-client-connection-with-VLAN)
 # TLS
 * [Create CA and server certificates](https://github.com/egoni/Documentation/wiki/TLS-create-CA-and-server-certificates)
 * [Create signing request](https://github.com/egoni/Documentation/wiki/TLS-create-signing-request)
