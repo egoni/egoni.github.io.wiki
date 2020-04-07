@@ -55,3 +55,4 @@
 * [Create CA and server certificates](https://github.com/egoni/Documentation/wiki/TLS-create-CA-and-server-certificates)
 * [Create signing request](https://github.com/egoni/Documentation/wiki/TLS-create-signing-request)
 * [Convert p12 certificate](https://github.com/egoni/Documentation/wiki/TLS-convert-p12-certificate)
+* [Create self signed certificate](https://github.com/egoni/documentation/wiki/Create-self-signed-certificate)
