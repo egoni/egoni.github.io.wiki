@@ -88,7 +88,7 @@ vi /etc/default/ufw
 #DEFAULT_FORWARD_POLICY="DROP"
 DEFAULT_FORWARD_POLICY="ACCEPT"
 ```
-Add custom iptables rules:
+Add custom iptables rules on top of the _before.rules_ file:
 ```
 vi /etc/ufw/before.rules
 ```
@@ -109,12 +109,8 @@ vi /etc/ufw/before.rules
 -A POSTROUTING -o eth0 -s 10.9.8.0/24 -j MASQUERADE
 COMMIT
 # END OpenVPN
-
-# Don't delete these required lines, otherwise there will be errors
-*filter
-:ufw-before-input - [0:0]
 ```
-Reload rules
+Reload ufw rules
 ```
 ufw disable
 ufw enable
