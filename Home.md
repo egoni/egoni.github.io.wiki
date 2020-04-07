@@ -13,6 +13,7 @@
 * [Example rewrite rules](https://github.com/egoni/Documentation/wiki/Apache-example-rewrite-rules)
 * [LDAP authentication](https://github.com/egoni/Documentation/wiki/Apache-ldap-authentication)
 * [HTTPS redirect](https://github.com/egoni/Documentation/wiki/Apache-HTTPS-redirect)
+* [Cookie hardening](https://github.com/egoni/documentation/wiki/Apache-cookie-hardening)
 
 ## Debian
 * [Configure timezone](https://github.com/egoni/Documentation/wiki/Debian-configure-timezone)
