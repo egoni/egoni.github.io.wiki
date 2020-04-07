@@ -55,6 +55,10 @@ Start OpenVPN with _server_ configuration:
 systemctl start openvpn@server
 systemctl enable openvpn@server
 ```
+Add ufw rule:
+```
+ufw allow 1194/udp comment "OpenVPN"
+```
 To create additional client certificates:
 ```
 cd /etc/openvpn/easy-rsa/
