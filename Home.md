@@ -44,6 +44,7 @@
 * [Exchange calendar settings](https://github.com/egoni/Documentation/wiki/Exchange-calendar-settings)
 ## Windows
 * [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
+* [Backup wbadmin delete old backups](https://github.com/egoni/documentation/wiki/Windows-wbadmin-backup-delete-versions)
 ## Hyper-V
 * [Linux EFI boot loader fix](https://github.com/egoni/Documentation/wiki/Hyper-V-linux-EFI-boot-loader-fix)
 
