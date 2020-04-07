@@ -15,12 +15,12 @@ ln -s openssl-1.0.0.cnf openssl.cnf
 Create CA and server certificate:
 ```
 ./build-ca
-./build-key-server server
+./build-key-server servername
 ./build-dh
 ```
 Create client certificate:
 ```
-./build-key clientnamee
+./build-key clientname
 ```
 Configuration:
 ```
