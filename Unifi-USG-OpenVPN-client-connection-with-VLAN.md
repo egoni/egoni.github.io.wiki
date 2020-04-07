@@ -83,7 +83,7 @@ client
 dev tun
 proto tcp
 
-remote 95.217.135.169 443
+remote X.X.X.X XXX
 resolv-retry infinite
 nobind
 persist-key
