@@ -26,3 +26,7 @@ HidServAuth h7v7p5to3nofdazq.onion ZvDSCtX54B4RXqnBGtcbZwh
 ```
 Proxy configuration for Putty:
 _Connection -> Proxy -> PROXY5, localhost, 9050_
+Connection:
+```
+h7v7p5to3nofdazq.onion:21337
+```
