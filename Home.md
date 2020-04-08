@@ -31,6 +31,7 @@
 
 ## SSH
 * [Configure multiple sshd instances](https://github.com/egoni/Documentation/wiki/SSH-configure-multiple-sshd-instanaces)
+* [TOR connection](https://github.com/egoni/documentation/wiki/TOR-connection)
 
 ## Misc
 * [Disable CTRL+ALT+DEL reboot](https://github.com/egoni/Documentation/wiki/Disable-CTRL-ALT-DEL-reboot)
