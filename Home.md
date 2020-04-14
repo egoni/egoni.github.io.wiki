@@ -17,6 +17,7 @@
 
 ## Debian
 * [Configure timezone](https://github.com/egoni/Documentation/wiki/Debian-configure-timezone)
+* [Kubernetes Debian installation](https://github.com/egoni/documentation/wiki/Debian-Kubernetes-installation)
 
 ## Mail
 * [Dovecot sieve rules](https://github.com/egoni/Documentation/wiki/Mail-dovecot-sieve-rules)
@@ -38,7 +39,6 @@
 * [Find commands](https://github.com/egoni/Documentation/wiki/Linux-find-commands)
 * [Keepalived](https://github.com/egoni/Documentation/wiki/Keepalived-loadbalancer)
 * [Message of the day](https://github.com/egoni/Documentation/wiki/Message-of-the-day)
-* [Kubernetes Debian installation](https://github.com/egoni/documentation/wiki/Debian-Kubernetes-installation)
 * [Create swap file](https://github.com/egoni/documentation/wiki/Create-swap-file)
 
 # Microsoft
