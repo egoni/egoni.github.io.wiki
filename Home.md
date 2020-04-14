@@ -21,6 +21,7 @@
 
 ## Mail
 * [Dovecot sieve rules](https://github.com/egoni/Documentation/wiki/Mail-dovecot-sieve-rules)
+* [Postfix add subject logging](https://github.com/egoni/documentation/wiki/Postfix-add-subject-logging)
 
 ## Package management
 * [APT Policy](https://github.com/egoni/Documentation/wiki/APT-policy)
