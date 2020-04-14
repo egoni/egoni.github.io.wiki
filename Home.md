@@ -38,6 +38,7 @@
 * [Find commands](https://github.com/egoni/Documentation/wiki/Linux-find-commands)
 * [Keepalived](https://github.com/egoni/Documentation/wiki/Keepalived-loadbalancer)
 * [Message of the day](https://github.com/egoni/Documentation/wiki/Message-of-the-day)
+* [Kubernetes Debian installation](https://github.com/egoni/documentation/wiki/Debian-Kubernetes-installation)
 
 # Microsoft
 ## Cloud
