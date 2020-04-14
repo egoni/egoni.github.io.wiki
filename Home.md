@@ -57,6 +57,8 @@
 
 # Networking
 * [Unifi USG OpenVPN client connection with VLAN](https://github.com/egoni/Documentation/wiki/Unifi-USG-OpenVPN-client-connection-with-VLAN)
+* [Strongswan azure VPN setup](https://github.com/egoni/documentation/wiki/Strongswan-azure-VPN-setup)
+
 # TLS
 * [Create CA and server certificates](https://github.com/egoni/Documentation/wiki/TLS-create-CA-and-server-certificates)
 * [Create signing request](https://github.com/egoni/Documentation/wiki/TLS-create-signing-request)
