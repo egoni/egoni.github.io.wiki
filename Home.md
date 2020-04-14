@@ -48,6 +48,7 @@
 * [Office 365 connect with PowerShell](https://github.com/egoni/Documentation/wiki/Office-365-connect-with-PowerShell)
 * [Exchange search and delete mailbox items](https://github.com/egoni/Documentation/wiki/Exchange-search-and-delete-mailbox-items)
 * [Exchange calendar settings](https://github.com/egoni/Documentation/wiki/Exchange-calendar-settings)
+* [Exchange create room lists](https://github.com/egoni/documentation/wiki/Exchange-create-room-lists)
 ## Windows
 * [Remove or add computer to domain](https://github.com/egoni/Documentation/wiki/Windows-remove-or-add-computer-to-domain)
 * [Backup wbadmin delete old backups](https://github.com/egoni/documentation/wiki/Windows-wbadmin-backup-delete-versions)
