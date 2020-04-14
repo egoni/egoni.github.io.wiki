@@ -40,6 +40,7 @@
 * [Keepalived](https://github.com/egoni/Documentation/wiki/Keepalived-loadbalancer)
 * [Message of the day](https://github.com/egoni/Documentation/wiki/Message-of-the-day)
 * [Create swap file](https://github.com/egoni/documentation/wiki/Create-swap-file)
+* [Uncomplicated firewall ufw examples](https://github.com/egoni/documentation/wiki/Uncomplicated-firewall-ufw-examples)
 
 # Microsoft
 ## Cloud
