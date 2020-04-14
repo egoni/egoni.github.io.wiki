@@ -56,6 +56,7 @@
 * [Backup wbadmin delete old backups](https://github.com/egoni/documentation/wiki/Windows-wbadmin-backup-delete-versions)
 * [NTP DC configuration](https://github.com/egoni/documentation/wiki/Windows-DC-ntp-configuration)
 * [RDP CredSSP client workaround](https://github.com/egoni/documentation/wiki/RDP-CredSSP-client-workaround)
+* [Create LPR print job](https://github.com/egoni/documentation/wiki/Create-LPR-print-job)
 ## Hyper-V
 * [Linux EFI boot loader fix](https://github.com/egoni/Documentation/wiki/Hyper-V-linux-EFI-boot-loader-fix)
 
