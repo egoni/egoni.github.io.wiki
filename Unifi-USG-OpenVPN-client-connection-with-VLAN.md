@@ -3,7 +3,7 @@ First create a new VLAN
 * Subnet: 192.168.50.0/24
 * Interface: eth1.50
 
-Create custom config and save it on the controller _/data/sites/default/getway.config.json_
+Create custom config and save it on the controller _/data/sites/default/gateway.config.json_
 ```json
 {
    "firewall": {
