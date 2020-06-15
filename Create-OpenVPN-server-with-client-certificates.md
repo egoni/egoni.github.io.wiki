@@ -68,6 +68,7 @@ cd /etc/openvpn/easy-rsa/
 ## Routing
 To enable routing for clients add these to the server configuration:
 ```
+route 10.9.8.0 255.255.255.0
 push "redirect-gateway def1"
 push "dhcp-option DNS 8.8.8.8"
 ```
